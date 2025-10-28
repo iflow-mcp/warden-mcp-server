@@ -1,9 +1,11 @@
 {
-  "name": "warden-magento-mcp-server",
+  "name": "@iflow-mcp/warden-mcp-server",
   "version": "1.0.0",
   "description": "MCP Server for Warden + Magento 2 development workflow with project initialization",
   "main": "server.js",
-  "type": "module",
+  "bin": {
+    "warden-mcp-server": "server.js"
+  },
   "scripts": {
     "start": "node server.js",
     "dev": "node --inspect server.js"
